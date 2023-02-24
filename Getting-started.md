@@ -1,0 +1,1 @@
+In this section, you will be guided to take in hand the theme development and customization in practical way:
